@@ -198,14 +198,14 @@ speedups = ["Brotli (>=1.2) ; platform_python_implementation == \"CPython\" and 
 
 [[package]]
 name = "aiohttp-devtools"
-version = "1.1.2"
+version = "1.2.0"
 description = "Dev tools for aiohttp"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "aiohttp-devtools-1.1.2.tar.gz", hash = "sha256:aae66fc9dd36b6c13e1ca381004dfaa4db6ba0dd50764c8ae3a49c1ed43f9587"},
-    {file = "aiohttp_devtools-1.1.2-py38.py39.py310.py311-none-any.whl", hash = "sha256:d8545e217146df97459b3765fd786c98d0851c79d56162ad8d4145f719ab0391"},
+    {file = "aiohttp_devtools-1.2.0-py311.py312.py313-none-any.whl", hash = "sha256:e88755f6468f2b78e57a6ddfff1668ceaa0b491a6e4bc7fe962223cf81d3631d"},
+    {file = "aiohttp_devtools-1.2.0.tar.gz", hash = "sha256:918b9a4d5ee26f345ae46584c3977d9a4e363e160ec4b26b18e30b799cb82518"},
 ]
 
 [package.dependencies]
@@ -1617,4 +1617,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.11"
-content-hash = "03070adcca07087dca2e9cb80749486140498ed420a067a129c19229c86a2b72"
+content-hash = "96a4634cb497ccac3c4d52df1b4151bf84990f948f7c2123693727aa5a80b9cb"
