@@ -11,7 +11,7 @@ dependencies = [
     "flask-orjson>=2.0.0; platform.python_implementation == 'CPython'",
     "hypercorn>=0.17.3",
     "quart>=0.23.1",
-    "quart-cors>=0.8.0",
+    "quart-cors>=0.9.0",
     "redis[hiredis]>=8.2.0",
     "uvloop>=0.23.0; sys_platform == 'linux'",
 ]
