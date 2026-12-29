@@ -341,14 +341,14 @@ wheels = [
 
 [[package]]
 name = "quart-cors"
-version = "0.8.0"
+version = "0.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "quart" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/14/b1/2a65be601f3c92c913f3321ee186d10c2da4325447b4b0fca83e0c493c60/quart_cors-0.8.0.tar.gz", hash = "sha256:ac32c4931da6fba944e9e2d3f856f2db4fd82e3fb905a09646086780c221a118", size = 12466, upload-time = "2024-12-27T20:34:32.245Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/15/86/a9b46915c1a9e48969c5196f44a9ae33b8df0339ccc03ddc11f711fd67d9/quart_cors-0.9.0.tar.gz", hash = "sha256:c6d58f1aeb43c23c3eff77210d05c64f39280330ed0a0bbb7fd7b3043f4645f3", size = 12385, upload-time = "2026-12-23T11:02:48.209Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ea/31/da390a5a10674481dea2909178973de81fa3a246c0eedcc0e1e4114f52f8/quart_cors-0.8.0-py3-none-any.whl", hash = "sha256:62dc811768e2e1704d2b99d5880e3eb26fc776832305a19ea53db66f63837767", size = 8698, upload-time = "2024-12-27T20:34:29.511Z" },
+    { url = "https://files.pythonhosted.org/packages/65/7f/d5f135c5beddb23f5f327b1ecc852f63e4751dec0b029ad1b554190e906f/quart_cors-0.9.0-py3-none-any.whl", hash = "sha256:56ef51543970e9cc98f3d8691613a34496a4ce1d4186aff4c1277b2b75c29317", size = 8628, upload-time = "2026-12-23T11:02:46.762Z" },
 ]
 
 [[package]]
@@ -424,7 +424,7 @@ requires-dist = [
     { name = "flask-orjson", marker = "platform_python_implementation == 'CPython'", specifier = ">=2.0.0" },
     { name = "hypercorn", specifier = ">=0.17.3" },
     { name = "quart", specifier = ">=0.23.1" },
-    { name = "quart-cors", specifier = ">=0.8.0" },
+    { name = "quart-cors", specifier = ">=0.9.0" },
     { name = "redis", extras = ["hiredis"], specifier = ">=8.2.0" },
     { name = "uvloop", marker = "sys_platform == 'linux'", specifier = ">=0.23.0" },
 ]
